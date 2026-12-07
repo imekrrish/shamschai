@@ -16,7 +16,7 @@ const mainNavLinks = [
 function Logo() {
   return (
     <Link to="/" className="logo brand-logo-modern" aria-label="Shams Masala Chai Home">
-      <img className="brand-logo-image" src="/assets/shams/brand/shams-logo.png" alt="Sham’s Masala Chai — It’s a modern woman’s recipe" />
+      <img className="brand-logo-image" src="/assets/shams/brand/shams-logo.png" alt="Shams Chai" />
     </Link>
   );
 }
